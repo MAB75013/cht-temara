@@ -35,8 +35,9 @@ def render(l):
     h = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{H.escape(c["desc"])}">', h, 1)
     h = re.sub(r'<meta property="og:[^>]+>', '', h)
     alts = ''.join(f'<link rel="alternate" hreflang="{v["hreflang"]}" href="{BASE}{v["path"]}">' for v in LANGS.values()) + f'<link rel="alternate" hreflang="x-default" href="{BASE}">'
+    ROBOTS = '<meta name="robots" content="noindex,nofollow">' if PREVIEW else '<meta name="robots" content="index,follow,max-image-preview:large">'
     head = (f'<link rel="canonical" href="{BASE}{c["path"]}">{alts}'
-            (f'<meta name="robots" content="noindex,nofollow">' if PREVIEW else '<meta name="robots" content="index,follow,max-image-preview:large">')
+            f'{ROBOTS}'
             f'<meta property="og:type" content="website"><meta property="og:locale" content="{c["og"]}"><meta property="og:url" content="{BASE}{c["path"]}">'
             f'<meta property="og:title" content="{H.escape(c["title"])}"><meta property="og:description" content="{H.escape(c["desc"])}">'
             f'<meta property="og:image" content="{BASE}assets/img/facade-cht-temara.jpg"><meta property="og:image:width" content="1600"><meta property="og:image:height" content="1068">'
