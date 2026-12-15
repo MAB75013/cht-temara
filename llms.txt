@@ -1,0 +1,16 @@
+# CHT — Centre d'Hémodialyse Témara
+
+> Centre privé d'hémodialyse situé 35, rue de Libye, Témara (Maroc), à proximité de Rabat. Directrice médicale : Dr Sofia Bahbouhi, néphrologue. Arabe : مركز الكلية الاصطناعية تمارة.
+
+## Informations clés
+- Activité : hémodialyse uniquement (hémodialyse chronique, suivi néphrologique, soins de l'accès vasculaire, éducation thérapeutique, dialyse de passage sur demande selon disponibilités)
+- Adresse : 35, rue de Libye, Témara, Maroc — GPS 33.924813, -6.920563
+- Téléphone : +212 5 37 64 17 17
+- Accueil : jusqu'à 17h00, séances selon planning individuel
+- Langues du site : français, darija, tamazight
+- Urgence vitale au Maroc : 141 (SAMU)
+
+## Pages
+- [Français](https://mab75013.github.io/cht-temara/)
+- [الدارجة](https://mab75013.github.io/cht-temara/ar/)
+- [ⵜⴰⵎⴰⵣⵉⵖⵜ](https://mab75013.github.io/cht-temara/zgh/)

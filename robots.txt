@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mab75013.github.io/cht-temara/sitemap.xml
