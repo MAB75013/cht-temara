@@ -23,7 +23,14 @@ Site vitrine statique (HTML/CSS/JS, sans dépendance ni build) — français, da
 - Tamazight : les textes ajoutés sont masqués (classe `.ntz`) en attendant une traduction
 
 ## Photos
-Versions retouchées fournies par MAB (IA), d'après la galerie de hemodialysetemara.com, ramenées à deux formats (3:2 et 4:5) et passées en noir et blanc. La ligne arabe de l'enseigne, déformée par l'IA, a été remplacée par celle de la photo d'origine sur `facade` et `partage`. Pas de photo d'équipe : l'IA avait redessiné les visages.
+Style commun : lumière de fin de journée, hautes lumières dorées, ombres bleu nuit, matières et gestes plutôt que sourires de banque d'images. Seul le portrait est en noir et blanc.
+
+**Le centre** (`jardin`, `salle-dialyse`, `salle-haut`, `hall`, `facade`, `accueil`, `directrice`) : versions retouchées fournies par MAB, d'après hemodialysetemara.com. La ligne arabe de l'enseigne, déformée par l'IA, a été remplacée par celle de la photo d'origine sur `facade` et `partage`. Pas de photo d'équipe sans version fidèle des visages.
+
+**Images d'ambiance** (`ambiance-*`, `zellige-*`) : elles ne montrent ni le centre, ni son équipe, ni ses patients.
+- `ambiance-olivier` : Angèle Kamp, https://unsplash.com/photos/Frs2rFxGjec (licence Unsplash, usage commercial permis)
+- `ambiance-mains` : National Cancer Institute, https://unsplash.com/photos/person-wearing-gold-wedding-band-BxXgTQEw1M4 (licence Unsplash)
+- `zellige-large`, `zellige-haut` : image de synthèse, `tools/zellige.py` (Blender, `pip install bpy`)
 
 ## Référencement
 - Une page par langue : `/` (FR), `/ar/` (darija), `/zgh/` (tamazight), avec balises hreflang et canonical

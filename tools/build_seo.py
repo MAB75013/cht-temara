@@ -40,7 +40,7 @@ def render(l):
             f'{ROBOTS}'
             f'<meta property="og:type" content="website"><meta property="og:locale" content="{c["og"]}"><meta property="og:url" content="{BASE}{c["path"]}">'
             f'<meta property="og:title" content="{H.escape(c["title"])}"><meta property="og:description" content="{H.escape(c["desc"])}">'
-            f'<meta property="og:image" content="{BASE}assets/img/partage.jpg"><meta property="og:image:width" content="1443"><meta property="og:image:height" content="963">'
+            f'<meta property="og:image" content="{BASE}assets/img/partage.jpg"><meta property="og:image:width" content="1443"><meta property="og:image:height" content="901">'
             f'<meta name="twitter:card" content="summary_large_image">'
             f'<meta name="geo.region" content="MA-RAB"><meta name="geo.placename" content="Témara"><meta name="geo.position" content="33.924813;-6.920563"><meta name="ICBM" content="33.924813, -6.920563">'
             '<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>')

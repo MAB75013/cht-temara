@@ -194,6 +194,7 @@ const P={
 "visit_n": "5"
 }
 };
+P.fr.amb="Photo d'illustration";P.ary.amb="صورة توضيحية";
 for(const l in P)Object.assign(T[l],P[l]);
 const WA="";
 const TIF={"ⴰ":"a","ⴱ":"b","ⴳ":"g","ⴷ":"d","ⴹ":"ḍ","ⴻ":"e","ⴼ":"f","ⴽ":"k","ⵀ":"h","ⵃ":"ḥ","ⵄ":"ɛ","ⵅ":"x","ⵇ":"q","ⵉ":"i","ⵊ":"j","ⵍ":"l","ⵎ":"m","ⵏ":"n","ⵓ":"u","ⵔ":"r","ⵕ":"ṛ","ⵖ":"ɣ","ⵙ":"s","ⵚ":"ṣ","ⵛ":"c","ⵜ":"t","ⵟ":"ṭ","ⵡ":"w","ⵢ":"y","ⵣ":"z","ⵥ":"ẓ","ⵯ":"ʷ"};
@@ -220,17 +221,8 @@ hb.addEventListener('click',()=>{const o=sh.classList.toggle('open');hb.setAttri
 sh.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{sh.classList.remove('open');hb.setAttribute('aria-expanded','false')}));
 // apparition douce au défilement
 const io=('IntersectionObserver' in window)?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'}):null;
-document.querySelectorAll('.sh,.sv,.sess,.lead-card,.tm,.step,.docs,.pcta,.faq details,.cc,.cg>*,.kg>*').forEach((el,i)=>{if(io){el.classList.add('rv');el.style.transitionDelay=(i%3)*70+'ms';io.observe(el)}});
-const hd=document.querySelector('header');addEventListener('scroll',()=>hd.classList.toggle('sc',scrollY>8),{passive:true});
-// animations au défilement : séance pas à pas, parcours, séparateurs
-if(io&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
-  const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io2.unobserve(e.target)}}),{threshold:.35});
-  document.querySelectorAll('.steps,.frieze').forEach(el=>io2.observe(el));
-  const lis=[...document.querySelectorAll('.sess li')];let k=0,timer=null;
-  const step=()=>{lis.forEach((li,i)=>li.classList.toggle('on',i===k));k=(k+1)%lis.length};
-  const io3=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!timer){step();timer=setInterval(step,2200)}else if(!e.isIntersecting&&timer){clearInterval(timer);timer=null}}),{threshold:.4});
-  const se=document.querySelector('.sess');if(se)io3.observe(se);
-}else document.querySelectorAll('.sess li').forEach(li=>li.classList.add('on'));
+document.querySelectorAll('.sh,.st2>*,.olv .w>*,.cin,.kt,.sgt>*,.sess li,.doc>*,.tm,.steps li,.docs,.pcta,.num1,.row').forEach((el,i)=>{if(io){el.classList.add('rv');el.style.transitionDelay=(i%3)*70+'ms';io.observe(el)}});
+const hd=document.querySelector('header');addEventListener('scroll',()=>hd.classList.toggle('sc',scrollY>40),{passive:true});
 // galerie « Visiter le centre » : défilement natif (glissement au doigt), flèches et compteur
 const box=document.getElementById('box'),trk=box.querySelector('.trk'),sl=[...trk.children];let gi=0;
 const go=(n,b)=>{gi=Math.max(0,Math.min(sl.length-1,n));trk.scrollTo({left:sl[gi].offsetLeft-trk.offsetLeft,behavior:b||'smooth'});cnt()};
