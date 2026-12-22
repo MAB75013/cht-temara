@@ -22,7 +22,7 @@ Site vitrine statique (HTML/CSS/JS, sans dépendance ni build) — français, da
 - Tamazight : les textes ajoutés s'affichent en français en attendant une traduction
 
 ## Photos
-Originaux : galerie de hemodialysetemara.com. `tools/retouch.py` refait les retouches (perspective, lumière, étalonnage commun, cadrage), sans rien ajouter ni effacer.
+Versions retouchées fournies par MAB (IA), d'après la galerie de hemodialysetemara.com. La ligne arabe de l'enseigne, déformée par l'IA, a été remplacée par celle des photos d'origine sur `facade`, `facade-rue` et `partage`. Les visages de `equipe` ont été redessinés par l'IA : à valider par les personnes concernées.
 
 ## Référencement
 - Une page par langue : `/` (FR), `/ar/` (darija), `/zgh/` (tamazight), avec balises hreflang et canonical

@@ -141,14 +141,15 @@ const P={
 "x1_d": "Installation au lit, poids et tension avant de commencer.",
 "t1_d": "Spécialiste en néphrologie, hémodialyse et transplantation rénale, elle supervise la prise en charge de chaque patient : prescription de la dialyse, suivi biologique et adaptation du traitement.",
 "ce_t": "Une maison blanche, au calme",
-"ce_i": "Derrière les bougainvilliers de la rue de Libye, un bâtiment lumineux avec son jardin.",
+"ce_i": "Derrière les bougainvilliers de la rue de Libye, un bâtiment lumineux, un jardin, et une équipe qui prend le temps.",
 "since_l": "Depuis",
 "since_t": "Le premier centre d'hémodialyse de Témara",
 "since_d": "Plus de vingt ans auprès des patients de Témara et de leurs familles.",
 "p1_t": "La salle de dialyse",
-"p1_d": "De grandes fenêtres sur la verdure, des lits équipés de leur générateur.",
+"p1_d": "De grandes fenêtres sur la verdure.",
 "p2_t": "Le hall",
 "p2_d": "L'emblème du centre, incrusté dans le sol.",
+"p4_t": "L'accueil",
 "p3_t": "Le jardin",
 "p3_d": "Un olivier, des bougainvilliers, et une rampe vers l'entrée.",
 "co_t": "Pour votre confort",
@@ -187,14 +188,15 @@ const P={
 "x1_d": "كترتاح فالناموسية، كنقيسو الوزن والضغط قبل ما نبداو.",
 "t1_d": "مختصة فأمراض الكلي، تصفية الدم وزراعة الكلي. كتشرف على العلاج ديال كل مريض: الوصفة ديال الدياليز، التحاليل، وتعديل الدوا.",
 "ce_t": "دار بيضاء، فبلاصة هادية",
-"ce_i": "مورا البوغانفيليا ديال زنقة ليبيا، بناية مضوية بالجردة ديالها.",
+"ce_i": "مورا البوغانفيليا ديال زنقة ليبيا، بناية مضوية، جردة، وفريق كياخد الوقت ديالو معاك.",
 "since_l": "من",
 "since_t": "أول مركز لتصفية الدم فتمارة",
 "since_d": "كثر من عشرين عام مع المرضى ديال تمارة والعائلات ديالهم.",
 "p1_t": "قاعة الدياليز",
-"p1_d": "شراجم كبار على الخضورية، وناموسيات بالماكينات ديالهم.",
+"p1_d": "شراجم كبار على الخضورية.",
 "p2_t": "المدخل",
 "p2_d": "الشعار ديال المركز، مخدوم فالأرض.",
+"p4_t": "الاستقبال",
 "p3_t": "الجردة",
 "p3_d": "زيتونة، بوغانفيليا، وممر ساهل حتى للباب.",
 "co_t": "باش تكون مرتاح",
@@ -257,7 +259,7 @@ hb.addEventListener('click',()=>{const o=sh.classList.toggle('open');hb.setAttri
 sh.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{sh.classList.remove('open');hb.setAttribute('aria-expanded','false')}));
 // apparition douce au défilement
 const io=('IntersectionObserver' in window)?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'}):null;
-document.querySelectorAll('.sh,.sv,.sess,.lead-card,.tm,.step,.docs,.pcta,.faq details,.cc,.mp,.duo,.ph3 figure,.conf,.conv,.tph').forEach((el,i)=>{if(io){el.classList.add('rv');el.style.transitionDelay=(i%3)*70+'ms';io.observe(el)}});
+document.querySelectorAll('.sh,.sv,.sess,.lead-card,.tm,.step,.docs,.pcta,.faq details,.cc,.mp,.cj,.ctx,.cph figure,.sban,.conv,.tph').forEach((el,i)=>{if(io){el.classList.add('rv');el.style.transitionDelay=(i%3)*70+'ms';io.observe(el)}});
 const hd=document.querySelector('header');addEventListener('scroll',()=>hd.classList.toggle('sc',scrollY>8),{passive:true});
 // animations au défilement : séance pas à pas, parcours, séparateurs
 if(io&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
