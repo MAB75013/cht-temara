@@ -12,7 +12,7 @@ tpl = open('tools/template.html').read()
 LANGS = {
  'fr':  dict(path='', hreflang='fr-MA', htmllang='fr', dir='ltr', og='fr_MA',
    title="Centre d'Hémodialyse Témara (CHT) – Dialyse à Témara, près de Rabat",
-   desc="CHT, centre privé d'hémodialyse à Témara (35 rue de Libye), dirigé par le Dr Sofia Bahbouhi, néphrologue. Hémodialyse chronique, suivi néphrologique, dialyse de passage. Tél. 05 37 64 17 17."),
+   desc="CHT, centre privé d'hémodialyse à Témara (35 rue de Libye), dirigé par le Dr Sofia Bahbouhi, néphrologue. Ouvert en 2003. Hémodialyse, consultations, suivi des transplantés, dialyse de passage. Tél. 05 37 64 17 17."),
  'ary': dict(path='ar/', hreflang='ar-MA', htmllang='ary', dir='rtl', og='ar_MA',
    title="مركز الكلية الاصطناعية تمارة – الدياليز (تصفية الدم) فتمارة",
    desc="مركز خاص لتصفية الدم (الدياليز) فتمارة، 35 زنقة ليبيا، قريب للرباط. الدياليز المزمن، التتبع عند طبيبة الكلي، والدياليز للمرضى اللي دايزين. 05 37 64 17 17"),
@@ -40,7 +40,7 @@ def render(l):
             f'{ROBOTS}'
             f'<meta property="og:type" content="website"><meta property="og:locale" content="{c["og"]}"><meta property="og:url" content="{BASE}{c["path"]}">'
             f'<meta property="og:title" content="{H.escape(c["title"])}"><meta property="og:description" content="{H.escape(c["desc"])}">'
-            f'<meta property="og:image" content="{BASE}assets/img/facade-cht-temara.jpg"><meta property="og:image:width" content="1600"><meta property="og:image:height" content="1068">'
+            f'<meta property="og:image" content="{BASE}assets/img/facade.jpg"><meta property="og:image:width" content="1600"><meta property="og:image:height" content="1065">'
             f'<meta name="twitter:card" content="summary_large_image">'
             f'<meta name="geo.region" content="MA-RAB"><meta name="geo.placename" content="Témara"><meta name="geo.position" content="33.924813;-6.920563"><meta name="ICBM" content="33.924813, -6.920563">'
             '<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>')
@@ -48,9 +48,10 @@ def render(l):
     # JSON-LD
     clinic = {"@context": "https://schema.org", "@type": ["MedicalClinic", "LocalBusiness"], "@id": BASE + "#clinic",
       "name": "CHT — Centre d'Hémodialyse Témara", "alternateName": ["Centre d'Hémodialyse Témara", "مركز الكلية الاصطناعية تمارة", "CHT Témara", "Centre de Néphrologie et d'Hémodialyse Témara"],
-      "url": BASE, "image": BASE + "assets/img/facade-cht-temara.jpg", "logo": BASE + "assets/img/favicon.svg", "telephone": "+212537641717",
+      "url": BASE, "image": BASE + "assets/img/facade.jpg", "logo": BASE + "assets/img/favicon.svg", "telephone": "+212537641717", "faxNumber": "+212537641818", "email": "sofiabahbouhi@hemodialysetemara.com", "foundingDate": "2003",
+      "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "06:00", "closes": "17:00"},
       "description": LANGS['fr']['desc'], "medicalSpecialty": ["Nephrology", "Renal"],
-      "availableService": [{"@type": "MedicalTherapy", "name": n} for n in ["Hémodialyse chronique", "Suivi néphrologique", "Soins de l'accès vasculaire (fistule, cathéter)", "Dialyse de passage (vacances)", "Éducation thérapeutique du patient dialysé"]],
+      "availableService": [{"@type": "MedicalTherapy", "name": n} for n in ["Hémodialyse chronique", "Consultations de néphrologie", "Suivi des transplantés rénaux", "Soins de l'accès vasculaire (fistule, cathéter)", "Dialyse de passage (vacances)"]],
       "address": {"@type": "PostalAddress", "streetAddress": "35, rue de Libye", "addressLocality": "Témara", "addressRegion": "Rabat-Salé-Kénitra", "addressCountry": "MA"},
       "geo": {"@type": "GeoCoordinates", "latitude": 33.924813, "longitude": -6.920563},
       "hasMap": "https://maps.app.goo.gl/JKqZSKVMZ9dcD4Vv5", "sameAs": ["https://maps.app.goo.gl/JKqZSKVMZ9dcD4Vv5"],
@@ -65,6 +66,7 @@ def render(l):
     h = re.sub(r'<script type="application/ld\+json">.*?</script>', ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in lds), h, 1, flags=re.S)
     # chemins relatifs + liens de langue
     h = h.replace('href="assets/', f'href="{pre}assets/').replace('src="assets/', f'src="{pre}assets/')
+    h = re.sub(r'srcset="[^"]*"', lambda m: m.group(0).replace('assets/', f'{pre}assets/'), h)
     for k, v in LANGS.items():
         h = h.replace(f'<button data-lang="{k}"', f'<button data-lang="{k}" data-href="{pre}{v["path"]}"')
     # liens textuels de langue (crawl) dans le pied de page
@@ -90,10 +92,13 @@ open('llms.txt', 'w').write(f'''# CHT — Centre d'Hémodialyse Témara
 > Centre privé d'hémodialyse situé 35, rue de Libye, Témara (Maroc), à proximité de Rabat. Directrice médicale : Dr Sofia Bahbouhi, néphrologue. Arabe : مركز الكلية الاصطناعية تمارة.
 
 ## Informations clés
-- Activité : hémodialyse uniquement (hémodialyse chronique, suivi néphrologique, soins de l'accès vasculaire, éducation thérapeutique, dialyse de passage sur demande selon disponibilités)
+- Ouvert en 2003, premier centre d'hémodialyse de Témara
+- Activité : hémodialyse chronique, consultations de néphrologie, suivi des transplantés rénaux, soins de l'accès vasculaire, dialyse de passage sur demande selon disponibilités
+- Conventions : CNOPS, CNSS, Mutuelle des FAR, partenariat public-privé
 - Adresse : 35, rue de Libye, Témara, Maroc — GPS 33.924813, -6.920563
 - Téléphone : +212 5 37 64 17 17
-- Accueil : jusqu'à 17h00, séances selon planning individuel
+- Horaires : lundi au samedi, 6h00 – 17h00, séances selon planning individuel
+- E-mail : sofiabahbouhi@hemodialysetemara.com
 - Langues du site : français, darija, tamazight
 - Urgence vitale au Maroc : 141 (SAMU)
 

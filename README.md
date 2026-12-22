@@ -6,7 +6,7 @@ Site vitrine statique (HTML/CSS/JS, sans dépendance ni build) — français, da
 - `index.html` — page unique
 - `assets/css/style.css` — styles (mobile-first)
 - `assets/js/app.js` — traductions, choix de langue, menu, animations
-- `assets/img/` — photo de façade, favicon
+- `assets/img/` — photos (grand format + `-800` pour mobile), favicon
 
 ## Réglages rapides (dans `assets/js/app.js`)
 - `const WA=""` → numéro WhatsApp du centre au format international sans « + » (ex. `2126XXXXXXXX`). Vide = bouton masqué.
@@ -17,6 +17,12 @@ Site vitrine statique (HTML/CSS/JS, sans dépendance ni build) — français, da
 - Services annoncés, liste des documents « dialyse de passage », FAQ
 - Mentions légales : directeur de la publication, hébergeur
 - Relecture des textes en tamazight par un locuteur natif
+
+- Contenus repris de hemodialysetemara.com (site de 2017) : conventions (CNOPS, CNSS, FAR, PPP), horaires, équipements, membres visibles sur les photos
+- Tamazight : les textes ajoutés s'affichent en français en attendant une traduction ; « Installation au fauteuil » est à corriger (le centre a des lits)
+
+## Photos
+Originaux : galerie de hemodialysetemara.com. `tools/retouch.py` refait les retouches (perspective, lumière, couleurs, cadrage). Seule modification de contenu : un tuyau d'arrosage effacé dans `jardin.jpg`.
 
 ## Référencement
 - Une page par langue : `/` (FR), `/ar/` (darija), `/zgh/` (tamazight), avec balises hreflang et canonical
