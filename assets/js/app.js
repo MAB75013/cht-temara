@@ -148,7 +148,7 @@ const P={
 "k4_t": "Accès facilité",
 "k4_d": "Pour les personnes à mobilité réduite.",
 "visit": "Visiter le centre",
-"visit_n": "5 photos",
+"visit_n": "4 photos",
 "g1": "La façade, 35 rue de Libye",
 "g2": "La salle de dialyse, lits face au jardin",
 "g3": "Le jardin et la montée vers l'entrée",
@@ -175,7 +175,7 @@ const P={
 "k4_t": "دخول ساهل",
 "k4_d": "للناس اللي كيصعاب عليهم المشي.",
 "visit": "زور المركز",
-"visit_n": "5 تصاور",
+"visit_n": "4 تصاور",
 "g1": "الواجهة، 35 زنقة ليبيا",
 "g2": "قاعة الدياليز، الناموسيات قدام الجردة",
 "g3": "الجردة والطلعة للباب",
@@ -191,7 +191,7 @@ const P={
 "nav_centre": "ⴰⵎⵔⴽⵣ",
 "ce_t": "ⴰⵎⵔⴽⵣ ⵏⵏⵖ",
 "visit": "ⴰⵎⵔⴽⵣ",
-"visit_n": "5"
+"visit_n": "4"
 }
 };
 P.fr.amb="Photo d'illustration";P.ary.amb="صورة توضيحية";
@@ -219,9 +219,11 @@ document.querySelector('.tabbar').style.setProperty('--n',document.querySelector
 const hb=document.querySelector('.hbtn'),sh=document.getElementById('sheet');
 hb.addEventListener('click',()=>{const o=sh.classList.toggle('open');hb.setAttribute('aria-expanded',o)});
 sh.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{sh.classList.remove('open');hb.setAttribute('aria-expanded','false')}));
+// blocs repliés sur téléphone, toujours ouverts sur grand écran
+const mq=matchMedia('(min-width:900px)'),fo=()=>document.querySelectorAll('.fold').forEach(d=>{d.open=mq.matches;d.firstElementChild.tabIndex=mq.matches?-1:0});fo();mq.addEventListener('change',fo);
 // apparition douce au défilement
 const io=('IntersectionObserver' in window)?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'}):null;
-document.querySelectorAll('.sh,.st2>*,.olv .w>*,.cin,.kt,.sgt>*,.sess li,.doc>*,.tm,.steps li,.docs,.pcta,.num1,.row').forEach((el,i)=>{if(io){el.classList.add('rv');el.style.transitionDelay=(i%3)*70+'ms';io.observe(el)}});
+document.querySelectorAll('.sh,.st2>*,.olv .w>*,.cin,.kt,.sgt>*,.doc>*,.tm,.steps li,.docs,.pcta,.num1,.row').forEach((el,i)=>{if(io){el.classList.add('rv');el.style.transitionDelay=(i%3)*70+'ms';io.observe(el)}});
 const hd=document.querySelector('header');addEventListener('scroll',()=>hd.classList.toggle('sc',scrollY>40),{passive:true});
 // galerie « Visiter le centre » : défilement natif (glissement au doigt), flèches et compteur
 const box=document.getElementById('box'),trk=box.querySelector('.trk'),sl=[...trk.children];let gi=0;

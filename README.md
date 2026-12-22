@@ -3,19 +3,23 @@
 Site vitrine statique (HTML/CSS/JS, sans dépendance ni build) — français, darija, tamazight (tifinagh + latin).
 
 ## Structure
-- `index.html` — page unique
+- `index.html`, `ar/`, `zgh/` : pages générées, ne pas les modifier à la main
+- `tools/template.html` : structure de la page ; `tools/T.json` : textes ; `tools/build_seo.py` : génération
 - `assets/css/style.css` — styles (mobile-first)
 - `assets/js/app.js` — traductions, choix de langue, menu, animations
-- `assets/img/` — photo de façade, favicon
+- `assets/img/` : photos (voir « Photos »), favicon
 
 ## Réglages rapides (dans `assets/js/app.js`)
 - `const WA=""` → numéro WhatsApp du centre au format international sans « + » (ex. `2126XXXXXXXX`). Vide = bouton masqué.
 - Textes : objets `T.fr`, `T.ary`, `T.zgh` (et `X` pour les ajouts).
 
 ## À valider par le centre avant mise en production
+- Jours et heures d'ouverture ; conventions (la CNOPS a été transférée à la CNSS, loi 54-23)
+- Logo : étoile de l'en-tête ou emblème CHT du hall
+- Photo du secrétariat : retirée de la galerie en attendant l'accord des deux salariées
 - Orthographe du prénom de la directrice médicale (Sofia / Safia)
 - Services annoncés, liste des documents « dialyse de passage », FAQ
-- Mentions légales : directeur de la publication, hébergeur
+- Mentions légales : directeur de la publication
 - Relecture des textes en tamazight par un locuteur natif
 
 - Contenus repris de hemodialysetemara.com : conventions (CNOPS, CNSS, FAR, PPP), date d'ouverture, confort, e-mail, fax
@@ -25,7 +29,7 @@ Site vitrine statique (HTML/CSS/JS, sans dépendance ni build) — français, da
 ## Photos
 Style commun : lumière de fin de journée, hautes lumières dorées, ombres bleu nuit, matières et gestes plutôt que sourires de banque d'images. Seul le portrait est en noir et blanc.
 
-**Le centre** (`jardin`, `salle-dialyse`, `salle-haut`, `hall`, `facade`, `accueil`, `directrice`) : versions retouchées fournies par MAB, d'après hemodialysetemara.com. La ligne arabe de l'enseigne, déformée par l'IA, a été remplacée par celle de la photo d'origine sur `facade` et `partage`. Pas de photo d'équipe sans version fidèle des visages.
+**Le centre** (`jardin`, `salle-dialyse`, `salle-haut`, `hall`, `facade`, `directrice`) : versions retouchées fournies par MAB, d'après hemodialysetemara.com. La ligne arabe de l'enseigne, déformée par l'IA, a été remplacée par celle de la photo d'origine sur `facade` et `partage`. Pas de photo d'équipe sans version fidèle des visages.
 
 **Images d'ambiance** (`ambiance-*`, `zellige-*`) : elles ne montrent ni le centre, ni son équipe, ni ses patients.
 - `ambiance-olivier` : Angèle Kamp, https://unsplash.com/photos/Frs2rFxGjec (licence Unsplash, usage commercial permis)
