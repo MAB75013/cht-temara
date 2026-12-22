@@ -194,8 +194,10 @@ const P={
 "visit_n": "4"
 }
 };
-P.fr.amb="Photo d'illustration";P.ary.amb="صورة توضيحية";
 for(const l in P)Object.assign(T[l],P[l]);
+// horaires et précisions repris de hemodialysetemara.com
+const H={"fr": {"hours": "Lundi au samedi, 6h00 à 17h00", "open": "Lundi au samedi, 6h00 à 17h00 · séances sur planning", "x1_d": "Installation sur le lit, poids et tension avant de commencer.", "visit_n": "6 photos", "g6": "L'équipe, devant l'entrée du centre"}, "ary": {"hours": "من الاثنين للسبت، من 6 ديال الصباح ل 5 ديال العشية", "open": "من الاثنين للسبت، من 6 ل 5 ديال العشية · الحصص على حساب البرنامج", "x1_d": "كتكّا فالناموسية، كنقيسو الوزن والضغط قبل ما نبداو.", "visit_n": "6 تصاور", "g6": "الفريق ديالنا قدام الباب ديال المركز"}, "zgh": {"hours": "ⴰⵢⵏⴰⵙ – ⴰⵙⵉⴹⵢⴰⵙ, 06:00 – 17:00", "open": "ⴰⵢⵏⴰⵙ – ⴰⵙⵉⴹⵢⴰⵙ, 06:00 – 17:00", "visit_n": "6"}};
+for(const l in H)Object.assign(T[l],H[l]);
 const WA="";
 const TIF={"ⴰ":"a","ⴱ":"b","ⴳ":"g","ⴷ":"d","ⴹ":"ḍ","ⴻ":"e","ⴼ":"f","ⴽ":"k","ⵀ":"h","ⵃ":"ḥ","ⵄ":"ɛ","ⵅ":"x","ⵇ":"q","ⵉ":"i","ⵊ":"j","ⵍ":"l","ⵎ":"m","ⵏ":"n","ⵓ":"u","ⵔ":"r","ⵕ":"ṛ","ⵖ":"ɣ","ⵙ":"s","ⵚ":"ṣ","ⵛ":"c","ⵜ":"t","ⵟ":"ṭ","ⵡ":"w","ⵢ":"y","ⵣ":"z","ⵥ":"ẓ","ⵯ":"ʷ"};
 const lat=s=>s.replace(/[\u2D30-\u2D7F]/g,c=>TIF[c]??c);
