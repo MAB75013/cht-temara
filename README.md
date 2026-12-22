@@ -18,11 +18,11 @@ Site vitrine statique (HTML/CSS/JS, sans dépendance ni build) — français, da
 - Mentions légales : directeur de la publication, hébergeur
 - Relecture des textes en tamazight par un locuteur natif
 
-- Contenus repris de hemodialysetemara.com (site de 2017) : conventions (CNOPS, CNSS, FAR, PPP), horaires, équipements, membres visibles sur les photos
-- Tamazight : les textes ajoutés s'affichent en français en attendant une traduction ; « Installation au fauteuil » est à corriger (le centre a des lits)
+- Contenus repris de hemodialysetemara.com (photos de 2017) : conventions (CNOPS, CNSS, FAR, PPP), horaires, équipements, salariés visibles sur la photo d'équipe
+- Tamazight : les textes ajoutés s'affichent en français en attendant une traduction
 
 ## Photos
-Originaux : galerie de hemodialysetemara.com. `tools/retouch.py` refait les retouches (perspective, lumière, couleurs, cadrage). Seule modification de contenu : un tuyau d'arrosage effacé dans `jardin.jpg`.
+Originaux : galerie de hemodialysetemara.com. `tools/retouch.py` refait les retouches (perspective, lumière, étalonnage commun, cadrage), sans rien ajouter ni effacer.
 
 ## Référencement
 - Une page par langue : `/` (FR), `/ar/` (darija), `/zgh/` (tamazight), avec balises hreflang et canonical

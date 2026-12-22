@@ -33,38 +33,35 @@ def fin(im,crop,W,dn,name,q=84,sharp=.45):
     im=cv2.addWeighted(im,1+sharp,cv2.GaussianBlur(im,(0,0),1.3),-sharp,0)
     cv2.imwrite(D+name+'.jpg',im,[cv2.IMWRITE_JPEG_QUALITY,q,cv2.IMWRITE_JPEG_PROGRESSIVE,1]);print(name,im.shape)
 R=lambda f:cv2.imread(O+f)
+def grade(im,sat=.86,c=.10,split=1.):
+    """Étalonnage commun : contraste doux, verts et magentas calmés, ombres bleu nuit, hautes lumières chaudes."""
+    x=np.arange(256)/255.;cur=x+c*np.sin((x-.5)*2*np.pi)*.5*.9
+    im=cv2.LUT(im,np.clip(cur*255,0,255).astype('uint8'))
+    hsv=cv2.cvtColor(im,cv2.COLOR_BGR2HSV);H=np.arange(256)
+    k=np.full(256,sat);k[(H>=32)&(H<=88)]=sat*.80;k[(H>=138)&(H<=168)]=sat*.88;k[(H>=95)&(H<=125)]=sat*.92
+    k=np.convolve(np.pad(k,6,'edge'),np.ones(13)/13,'valid');k[(H<=22)]=np.minimum(k[(H<=22)],.97)
+    hsv[:,:,1]=np.clip(hsv[:,:,1]*k[hsv[:,:,0]].astype('float32'),0,255).astype('uint8')
+    im=cv2.cvtColor(hsv,cv2.COLOR_HSV2BGR)
+    sh=np.array([7,1,-4.])*split;hi=np.array([-5,0,3.])*split        # B,V,R
+    return np.dstack([cv2.LUT(im[:,:,j],np.clip(np.arange(256)+sh[j]*(1-x)**2+hi[j]*x**2*(1-x)*3,0,255).astype('uint8')) for j in range(3)])
 def facade():
     im,_=keystone(R('IMG-20170918-WA0002.jpg'),(200,94,192,234),(1014,143,1031,469),1)
-    fin(tone(im,.28,.06,1.05,sat=1.0),(30,40,1250,852),1600,2,'facade')
+    fin(grade(tone(im,.12,.12,1.0,det=1.05,sat=1.)),(40,42,1225,782),1800,2,'facade',86,.35)
 def salle():
     im,_=keystone(R('IMG-20170918-WA0000.jpg'),(36,181,83,402),(858,0,878,389),.55)
-    im=wb(im,(700,60,840,200),.8);fin(tone(im,.55,.15,1.3),(70,60,1270,860),1600,3,'salle-dialyse')
-def salle2():
-    im=wb(R('DSC_1590-min.JPG'),(500,250,900,450),.8);fin(tone(im,.3,.25,1.25),(0,690,1600,1890),1400,0,'postes-dialyse')
-def accueil():
-    im=wb(R('DSC_1569-min.JPG'),(1090,130,1180,330),.85);im=tone(im,.18,.1,1.3,det=1.2,sat=1.08)
-    fin(im,(290,112,1400,852),1400,0,'accueil')
-def equipe():
-    fin(tone(R('DSC_1492-min.JPG'),.35,.3,1.05,sat=1.),(110,150,1385,1000),1600,0,'equipe-exterieur')
+    im=wb(im,(700,60,840,200),.65);fin(grade(tone(im,.38,.25,1.25,det=1.05),c=.13),(150,75,1270,915),1500,3,'salle-dialyse',86,.35)
+def postes():
+    im=wb(R('DSC_1590-min.JPG'),(500,250,900,450),.6);fin(grade(tone(im,.12,.3,1.18,det=1.05),c=.14),(0,700,1600,1900),1500,0,'postes-dialyse',86,.35)
 def hall():
-    im=wb(R('IMG-20170918-WA0009.jpg'),(300,60,500,100),.7);fin(tone(im,.3,.25,1.15),(60,190,725,957),1080,1,'equipe-hall')
-def entree():
-    fin(tone(R('IMG-20170918-WA0003.jpg'),.45,.1,1.1,sat=1.),(0,0,960,1280),1200,2,'entree')
-def jardin():                   # tuyau d'arrosage effacé (clonage de pelouse)
-    im=R('IMG-20170918-WA0005.jpg');h,w=im.shape[:2];sx,sy=290,150
-    m=np.zeros((h,w),'uint8')
-    cv2.ellipse(m,(155,882),(88,40),0,0,360,255,-1)
-    cv2.fillPoly(m,[np.int32([[3,815],[90,850],[90,872],[3,846]]),np.int32([[50,885],[235,890],[235,925],[130,945],[62,930]])],255)
-    m=cv2.dilate(m,np.ones((7,7),'uint8'));M=np.float32([[1,0,-sx],[0,1,-sy]])
-    src=cv2.warpAffine(im,M,(w,h),borderMode=cv2.BORDER_REFLECT)
-    a=cv2.GaussianBlur(m,(0,0),4).astype('float32')[...,None]/255
-    im=(im*(1-a)+src*a).astype('uint8')
-    fin(tone(im,.45,.1,1.1,sat=.98),(0,60,960,1240),1080,2,'jardin')
+    im=R('DSC_1587-min.JPG');fin(grade(tone(im,.15,.1,1.12,det=1.05),sat=.92,c=.12),(190,112,1450,1057),1500,0,'hall',86,.35)
+def equipe():
+    fin(grade(tone(R('DSC_1492-min.JPG'),.15,.4,1.0,det=1.03,sat=1.),c=.08),(110,238,1530,985),1800,0,'equipe',86,.3)
+def jardin():
+    im=R('IMG-20170918-WA0005.jpg')
+    fin(grade(tone(im,.25,.15,1.05,det=1.03,sat=1.)),(80,250,960,842),1400,2,'jardin',86,.35)
 def portrait():
-    im=wb(R('equipe1.jpg'),(20,500,220,640),.75);fin(tone(im,.2,.15,1.12,det=1.0,sat=1.),(180,436,690,946),900,1,'directrice',sharp=.3)
-def bureau():
-    im=wb(R('equipe2.jpg'),(20,60,200,240),.8);fin(tone(im,.4,.2,1.12),(60,10,960,670),1400,1,'bureau')
+    im=wb(R('equipe1.jpg'),(20,500,220,640),.7);fin(grade(tone(im,.05,.15,1.05,det=1.0,sat=1.),sat=.93,c=.08,split=.6),(192,436,690,934),1000,1,'directrice',88,.25)
 def rue():
     im,_=keystone(R('IMG-20170918-WA0004.jpg'),(333,140,330,275),(1158,132,1176,470),1)
-    fin(tone(im,.3,.06,1.06,sat=1.),(40,40,1250,900),1600,2,'rue')
-for n in sys.argv[1:] or 'facade salle salle2 accueil equipe hall entree jardin portrait bureau rue'.split(): globals()[n]()
+    fin(grade(tone(im,.12,.12,1.0,det=1.05,sat=1.)),(400,70,1235,870),1200,2,'rue',86,.35)
+for n in sys.argv[1:] or 'facade salle postes hall equipe jardin portrait rue'.split(): globals()[n]()
