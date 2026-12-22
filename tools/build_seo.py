@@ -40,7 +40,7 @@ def render(l):
             f'{ROBOTS}'
             f'<meta property="og:type" content="website"><meta property="og:locale" content="{c["og"]}"><meta property="og:url" content="{BASE}{c["path"]}">'
             f'<meta property="og:title" content="{H.escape(c["title"])}"><meta property="og:description" content="{H.escape(c["desc"])}">'
-            f'<meta property="og:image" content="{BASE}assets/img/partage.jpg"><meta property="og:image:width" content="1448"><meta property="og:image:height" content="869">'
+            f'<meta property="og:image" content="{BASE}assets/img/partage.jpg"><meta property="og:image:width" content="1443"><meta property="og:image:height" content="963">'
             f'<meta name="twitter:card" content="summary_large_image">'
             f'<meta name="geo.region" content="MA-RAB"><meta name="geo.placename" content="Témara"><meta name="geo.position" content="33.924813;-6.920563"><meta name="ICBM" content="33.924813, -6.920563">'
             '<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>')
@@ -49,7 +49,6 @@ def render(l):
     clinic = {"@context": "https://schema.org", "@type": ["MedicalClinic", "LocalBusiness"], "@id": BASE + "#clinic",
       "name": "CHT — Centre d'Hémodialyse Témara", "alternateName": ["Centre d'Hémodialyse Témara", "مركز الكلية الاصطناعية تمارة", "CHT Témara", "Centre de Néphrologie et d'Hémodialyse Témara"],
       "url": BASE, "image": BASE + "assets/img/partage.jpg", "logo": BASE + "assets/img/favicon.svg", "telephone": "+212537641717", "faxNumber": "+212537641818", "email": "sofiabahbouhi@hemodialysetemara.com", "foundingDate": "2003",
-      "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "06:00", "closes": "17:00"},
       "description": LANGS['fr']['desc'], "medicalSpecialty": ["Nephrology", "Renal"],
       "availableService": [{"@type": "MedicalTherapy", "name": n} for n in ["Hémodialyse chronique", "Suivi néphrologique", "Soins de l'accès vasculaire (fistule, cathéter)", "Dialyse de passage (vacances)", "Éducation thérapeutique du patient dialysé"]],
       "address": {"@type": "PostalAddress", "streetAddress": "35, rue de Libye", "addressLocality": "Témara", "addressRegion": "Rabat-Salé-Kénitra", "addressCountry": "MA"},
@@ -97,7 +96,7 @@ open('llms.txt', 'w').write(f'''# CHT — Centre d'Hémodialyse Témara
 - Activité : hémodialyse et consultations de néphrologie (hémodialyse chronique, suivi néphrologique, soins de l'accès vasculaire, éducation thérapeutique, dialyse de passage sur demande selon disponibilités)
 - Adresse : 35, rue de Libye, Témara, Maroc — GPS 33.924813, -6.920563
 - Téléphone : +212 5 37 64 17 17
-- Horaires : lundi au samedi, 6h00 – 17h00, séances selon planning individuel
+- Accueil : jusqu'à 17h00, séances selon planning individuel
 - Langues du site : français, darija, tamazight
 - Urgence vitale au Maroc : 141 (SAMU)
 

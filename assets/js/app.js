@@ -131,106 +131,67 @@ document.querySelectorAll('.tsz button').forEach(b=>b.addEventListener('click',(
 
 const X={"fr": {"fact2": "Un centre dédié à l'hémodialyse", "nav_passage": "De passage", "nav_faq": "Questions", "listen": "Écouter", "script_t": "Écrire en latin", "route_short": "Itinéraire", "call_short": "Appeler", "pass_t": "Dialyse de passage", "pass_i": "Vous séjournez à Témara ou à Rabat, par exemple l'été ? Contactez le centre quelques semaines avant votre arrivée pour vérifier les disponibilités.", "docs_t": "Documents généralement demandés", "d1": "Un courrier de votre néphrologue ou de votre centre habituel, avec votre prescription de dialyse", "d2": "Vos derniers bilans sanguins", "d3": "Des sérologies récentes : hépatites B et C, VIH", "d4": "Des informations sur votre accès vasculaire (fistule ou cathéter)", "d5": "Votre attestation de prise en charge ou d'assurance", "docs_n": "Liste indicative : le centre vous confirmera les documents exacts.", "f_t": "Questions fréquentes", "f1q": "Combien de temps dure une séance ?", "f1a": "Le plus souvent autour de 4 heures, généralement trois fois par semaine. La durée exacte dépend de votre prescription.", "f2q": "Que dois-je apporter à la première séance ?", "f2a": "Votre pièce d'identité, vos documents de prise en charge, vos derniers bilans et la liste de vos médicaments. Prévoyez des vêtements confortables qui dégagent facilement le bras de la fistule.", "f3q": "Puis-je venir accompagné ?", "f3a": "Un proche peut vous accompagner à l'accueil. Pour l'accès à la salle de soins, renseignez-vous auprès de l'équipe.", "f4q": "Ma dialyse est-elle prise en charge par l'AMO ?", "f4a": "L'hémodialyse chronique fait en général l'objet d'une prise en charge au titre des maladies de longue durée. Appelez le secrétariat : il vous expliquera les démarches et ce qui peut rester à votre charge.", "f5q": "Que faire si je ne me sens pas bien entre deux séances ?", "f5a": "Appelez le centre pendant les heures d'accueil. En cas d'urgence vitale (douleur dans la poitrine, essoufflement important, malaise), appelez immédiatement le 141.", "urg": "En cas d'urgence vitale, appelez le <a href=\"tel:141\">141</a> (SAMU, gratuit).", "disc": "Les informations de ce site sont générales et ne remplacent pas un avis médical.", "footer": "© 2026 CHT — Centre d'Hémodialyse Témara"}, "ary": {"fact2": "مركز مخصص لتصفية الدم", "nav_passage": "المرضى الدايزين", "nav_faq": "الأسئلة", "listen": "سمع", "script_t": "", "route_short": "الطريق", "call_short": "عيّط", "pass_t": "الدياليز للمرضى اللي دايزين", "pass_i": "إلا كنتي جاي لتمارة ولا الرباط، بحال فالصيف، تواصل مع المركز شي أسابيع قبل ما توصل باش تعرف واش كاينة بلاصة.", "docs_t": "الوراق اللي غالبا كيطلبو", "d1": "رسالة من طبيب الكلي ديالك ولا المركز ديالك، فيها الوصفة ديال الدياليز", "d2": "آخر التحاليل ديال الدم", "d3": "تحاليل جديدة ديال التهاب الكبد B و C و VIH", "d4": "معلومات على الفيستول ولا الكاتيتير", "d5": "ورقة التغطية الصحية ولا التأمين", "docs_n": "هادي لائحة تقريبية، المركز غادي يأكد ليك الوراق المطلوبة.", "f_t": "الأسئلة اللي كتتعاود", "f1q": "شحال كدوم الحصة؟", "f1a": "غالبا حوالي 4 ساعات، ثلاث مرات فالسيمانة. المدة بالضبط على حساب الوصفة ديالك.", "f2q": "شنو خاصني نجيب فأول حصة؟", "f2a": "البطاقة الوطنية، وراق التغطية الصحية، آخر التحاليل ولائحة الدوا ديالك. ولبس حوايج مريحين باش يبان الدراع ديال الفيستول بسهولة.", "f3q": "واش نقدر نجي مع شي حد؟", "f3a": "واحد من العائلة يقدر يجي معاك للاستقبال. على الدخول لقاعة العلاج، سول الفريق.", "f4q": "واش AMO كتغطي الدياليز؟", "f4a": "الدياليز المزمن غالبا كيدخل فالأمراض الطويلة. عيّط للسكريتارية باش يشرحو ليك الإجراءات وشنو اللي يقدر يبقى عليك.", "f5q": "شنو ندير إلا ما كنتش مزيان بين جوج حصص؟", "f5a": "عيّط للمركز فأوقات الاستقبال. فحالة الخطر (وجع فالصدر، ضيق كبير فالنفس، دوخة قوية)، عيّط دغيا ل 141.", "urg": "فحالة الطوارئ الخطيرة، عيّط ل <a href=\"tel:141\">141</a> (SAMU، بالمجان).", "disc": "المعلومات ديال هاد الموقع عامة وما كتعوضش الاستشارة الطبية.", "footer": "© 2026 مركز الكلية الاصطناعية تمارة"}, "zgh": {"fact2": "ⴷⵢⴰⵍⵉⵣ ⵖⴰⵙ", "nav_passage": "ⴰⵎⵣⵔⴰⵢ", "nav_faq": "ⵉⵙⵇⵙⵉⵜⵏ", "listen": "ⵙⴼⵍⴷ", "script_t": "Latin", "route_short": "ⴰⴱⵔⵉⴷ", "call_short": "ⵖⵔ", "pass_t": "ⵉⵎⵓⴹⴰⵏ ⵉⵎⵣⵔⴰⵢⵏ", "pass_i": "ⵖⵔ ⴰⵖ ⵇⴱⵍ ⴰⴷ ⴷ ⵜⴰⵡⴹⴷ.", "docs_t": "ⵉⵡⵔⴰⵇⵏ", "d1": "ⵜⴰⴱⵔⴰⵜ ⵏ ⵜⵟⴱⵉⴱⵜ ⵏⵏⴽ", "d2": "ⵜⵉⵃⵍⵉⵍⵉⵏ ⵏ ⵉⴷⴰⵎⵎⵏ", "d3": "ⵜⵉⵃⵍⵉⵍⵉⵏ: B, C, VIH", "d4": "ⴼⵉⵙⵜⵓⵍ ⵏⵖ ⴽⴰⵜⵉⵜⵉⵔ", "d5": "ⵉⵡⵔⴰⵇⵏ ⵏ AMO", "docs_n": "ⴰⵎⵔⴽⵣ ⴰⴷ ⴽ ⵢⵉⵏⵉ.", "f_t": "ⵉⵙⵇⵙⵉⵜⵏ", "urg": "<a href=\"tel:141\">141</a> · SAMU", "disc": "", "footer": "© 2026 ⴰⵎⵔⴽⵣ ⵏ ⴷⵢⴰⵍⵉⵣ ⵜⵎⴰⵔⴰ"}};
 for(const l in X)Object.assign(T[l],X[l]);
-// contenus repris de hemodialysetemara.com (mêmes clés dans tools/T.json) ; absent = repli sur le français
+// contenus repris de hemodialysetemara.com (mêmes clés dans tools/T.json)
 const P={
 "fr": {
 "nav_centre": "Le centre",
-"hero_text": "Un centre dédié à l'hémodialyse, dirigé par le Dr Sofia Bahbouhi, néphrologue. Des séances encadrées, un suivi médical régulier et une équipe qui accompagne chaque patient dans la durée.",
-"hours": "Lundi au samedi, 6h00 – 17h00",
-"open": "Ouvert du lundi au samedi, 6h00 – 17h00",
-"x1_d": "Installation au lit, poids et tension avant de commencer.",
-"t1_d": "Spécialiste en néphrologie, hémodialyse et transplantation rénale, elle supervise la prise en charge de chaque patient : prescription de la dialyse, suivi biologique et adaptation du traitement.",
-"ce_t": "Une maison blanche, au calme",
-"ce_i": "Derrière les bougainvilliers de la rue de Libye, un bâtiment lumineux, un jardin, et une équipe qui prend le temps.",
-"since_l": "Depuis",
+"ce_t": "Une salle lumineuse, ouverte sur le jardin",
+"ce_i": "De grandes fenêtres sur la verdure, des lits confortables, et une équipe présente du début à la fin de la séance.",
 "since_t": "Le premier centre d'hémodialyse de Témara",
-"since_d": "Plus de vingt ans auprès des patients de Témara et de leurs familles.",
-"p1_t": "La salle de dialyse",
-"p1_d": "De grandes fenêtres sur la verdure.",
-"p2_t": "Le hall",
-"p2_d": "L'emblème du centre, incrusté dans le sol.",
-"p4_t": "L'accueil",
-"p3_t": "Le jardin",
-"p3_d": "Un olivier, des bougainvilliers, et une rampe vers l'entrée.",
 "co_t": "Pour votre confort",
-"k1_t": "Lits confortables",
-"k1_d": "Réglables pendant toute la séance.",
+"k1_t": "Lits réglables",
+"k1_d": "Vous changez de position quand vous le souhaitez.",
 "k2_t": "Collation offerte",
 "k2_d": "À chaque séance, selon votre régime.",
 "k3_t": "Télévision et Wi-Fi",
-"k3_d": "À disposition des patients.",
-"k4_t": "Vestiaires",
-"k4_d": "Pour vous changer avant et après.",
-"k5_t": "Accès facilité",
-"k5_d": "Pour les personnes à mobilité réduite.",
-"k6_t": "Eau traitée sur place",
-"k6_d": "Avec décontamination thermique.",
-"k7_t": "Fresenius et Gambro",
-"k7_d": "Les marques de nos générateurs.",
-"k8_t": "Hygiène et sécurité",
-"k8_d": "Stérilisation quotidienne, vidéosurveillance.",
+"k3_d": "À disposition de tous les patients.",
+"k4_t": "Accès facilité",
+"k4_d": "Pour les personnes à mobilité réduite.",
+"visit": "Visiter le centre",
+"visit_n": "5 photos",
+"g1": "La façade, 35 rue de Libye",
+"g2": "La salle de dialyse, lits face au jardin",
+"g3": "Le jardin et la montée vers l'entrée",
+"g4": "Le secrétariat, pour vos rendez-vous et vos dossiers",
+"g5": "Le hall et l'emblème du centre",
+"cons": "En consultation : maladies rénales, hypertension, atteintes du rein liées au diabète, suivi des transplantés.",
 "conv_t": "Conventions",
-"conv_n": "Le secrétariat vous précise les modalités.",
 "conv_far": "Mutuelle des FAR",
 "conv_ppp": "Partenariat public-privé",
-"cons": "En consultation : maladies rénales, hypertension, atteintes du rein liées au diabète, suivi des transplantés.",
-"team_ph": "L'équipe du centre",
-"team_pd": "Infirmiers, aides-soignants, secrétariat et entretien.",
-"zoom": "Agrandir",
-"close": "Fermer",
 "mail_l": "E-mail"
 },
 "ary": {
 "nav_centre": "المركز",
-"hero_text": "مركز مخصص لتصفية الدم (الدياليز)، كتشرف عليه الدكتورة صوفيا بحبوحي، طبيبة مختصة فأمراض الكلي. حصص تحت المراقبة، تتبع طبي منتظم، وفريق كيبقى حدا كل مريض على طول.",
-"hours": "من الاثنين للسبت، 6:00 – 17:00",
-"open": "محلول من الاثنين للسبت، 6:00 – 17:00",
-"x1_d": "كترتاح فالناموسية، كنقيسو الوزن والضغط قبل ما نبداو.",
-"t1_d": "مختصة فأمراض الكلي، تصفية الدم وزراعة الكلي. كتشرف على العلاج ديال كل مريض: الوصفة ديال الدياليز، التحاليل، وتعديل الدوا.",
-"ce_t": "دار بيضاء، فبلاصة هادية",
-"ce_i": "مورا البوغانفيليا ديال زنقة ليبيا، بناية مضوية، جردة، وفريق كياخد الوقت ديالو معاك.",
-"since_l": "من",
+"ce_t": "قاعة مضوية، كتطل على الجردة",
+"ce_i": "شراجم كبار على الخضورية، ناموسيات مريحين، وفريق حاضر من البداية حتى لنهاية الحصة.",
 "since_t": "أول مركز لتصفية الدم فتمارة",
-"since_d": "كثر من عشرين عام مع المرضى ديال تمارة والعائلات ديالهم.",
-"p1_t": "قاعة الدياليز",
-"p1_d": "شراجم كبار على الخضورية.",
-"p2_t": "المدخل",
-"p2_d": "الشعار ديال المركز، مخدوم فالأرض.",
-"p4_t": "الاستقبال",
-"p3_t": "الجردة",
-"p3_d": "زيتونة، بوغانفيليا، وممر ساهل حتى للباب.",
 "co_t": "باش تكون مرتاح",
-"k1_t": "ناموسيات مريحين",
-"k1_d": "كيتقادو طول الحصة.",
+"k1_t": "ناموسيات كيتقادو",
+"k1_d": "كتبدل الجلسة ديالك وقتما بغيتي.",
 "k2_t": "ماكلة خفيفة فابور",
 "k2_d": "فكل حصة، على حساب الريجيم ديالك.",
 "k3_t": "تلفزة وويفي",
 "k3_d": "للمرضى كاملين.",
-"k4_t": "بيوت التبديل",
-"k4_d": "باش تبدل حوايجك قبل ومن بعد.",
-"k5_t": "دخول ساهل",
-"k5_d": "للناس اللي كيصعاب عليهم المشي.",
-"k6_t": "الما كيتعالج فالمركز",
-"k6_d": "بالتعقيم الحراري.",
-"k7_t": "Fresenius و Gambro",
-"k7_d": "الماركات ديال الماكينات ديالنا.",
-"k8_t": "النظافة والأمان",
-"k8_d": "تعقيم كل نهار، وكاميرات المراقبة.",
+"k4_t": "دخول ساهل",
+"k4_d": "للناس اللي كيصعاب عليهم المشي.",
+"visit": "زور المركز",
+"visit_n": "5 تصاور",
+"g1": "الواجهة، 35 زنقة ليبيا",
+"g2": "قاعة الدياليز، الناموسيات قدام الجردة",
+"g3": "الجردة والطلعة للباب",
+"g4": "السكريتارية، للمواعيد والملفات ديالك",
+"g5": "المدخل والشعار ديال المركز",
+"cons": "فالاستشارة: أمراض الكلي، الطونسيو، المشاكل ديال الكلي بسباب السكر، وتتبع المرضى اللي زرعو الكلية.",
 "conv_t": "الاتفاقيات",
-"conv_n": "السكريتارية غادي تشرح ليك التفاصيل.",
 "conv_far": "تعاضدية القوات المسلحة الملكية",
 "conv_ppp": "شراكة بين القطاع العام والخاص",
-"cons": "فالاستشارة: أمراض الكلي، الطونسيو، المشاكل ديال الكلي بسباب السكر، وتتبع المرضى اللي زرعو الكلية.",
-"team_ph": "الفريق ديال المركز",
-"team_pd": "ممرضين، مساعدين، سكريتارية ونظافة.",
-"zoom": "كبّر",
-"close": "سد",
 "mail_l": "الإيميل"
 },
 "zgh": {
 "nav_centre": "ⴰⵎⵔⴽⵣ",
-"hours": "6:00 – 17:00",
-"open": "6:00 – 17:00"
+"ce_t": "ⴰⵎⵔⴽⵣ ⵏⵏⵖ",
+"visit": "ⴰⵎⵔⴽⵣ",
+"visit_n": "5"
 }
 };
 for(const l in P)Object.assign(T[l],P[l]);
@@ -259,7 +220,7 @@ hb.addEventListener('click',()=>{const o=sh.classList.toggle('open');hb.setAttri
 sh.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{sh.classList.remove('open');hb.setAttribute('aria-expanded','false')}));
 // apparition douce au défilement
 const io=('IntersectionObserver' in window)?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'}):null;
-document.querySelectorAll('.sh,.sv,.sess,.lead-card,.tm,.step,.docs,.pcta,.faq details,.cc,.mp,.cj,.ctx,.cph figure,.sban,.conv,.tph').forEach((el,i)=>{if(io){el.classList.add('rv');el.style.transitionDelay=(i%3)*70+'ms';io.observe(el)}});
+document.querySelectorAll('.sh,.sv,.sess,.lead-card,.tm,.step,.docs,.pcta,.faq details,.cc,.cg>*,.kg>*').forEach((el,i)=>{if(io){el.classList.add('rv');el.style.transitionDelay=(i%3)*70+'ms';io.observe(el)}});
 const hd=document.querySelector('header');addEventListener('scroll',()=>hd.classList.toggle('sc',scrollY>8),{passive:true});
 // animations au défilement : séance pas à pas, parcours, séparateurs
 if(io&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
@@ -270,14 +231,17 @@ if(io&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
   const io3=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!timer){step();timer=setInterval(step,2200)}else if(!e.isIntersecting&&timer){clearInterval(timer);timer=null}}),{threshold:.4});
   const se=document.querySelector('.sess');if(se)io3.observe(se);
 }else document.querySelectorAll('.sess li').forEach(li=>li.classList.add('on'));
-// photos agrandies
-const box=document.getElementById('box'),gb=[...document.querySelectorAll('[data-zoom]')];let gi=0;
-const show=n=>{gi=(n+gb.length)%gb.length;const im=gb[gi].querySelector('img'),b=box.querySelector('img');b.src=im.src;b.alt=im.alt;box.querySelector('.cap').textContent=document.getElementById(gb[gi].getAttribute('aria-describedby')).textContent};
-gb.forEach((b,n)=>b.addEventListener('click',()=>{show(n);box.showModal()}));
+// galerie « Visiter le centre » : défilement natif (glissement au doigt), flèches et compteur
+const box=document.getElementById('box'),trk=box.querySelector('.trk'),sl=[...trk.children];let gi=0;
+const go=(n,b)=>{gi=Math.max(0,Math.min(sl.length-1,n));trk.scrollTo({left:sl[gi].offsetLeft-trk.offsetLeft,behavior:b||'smooth'});cnt()};
+const cnt=()=>{box.querySelector('.num').textContent=(gi+1)+' / '+sl.length;box.querySelector('.bp').disabled=gi===0;box.querySelector('.bn').disabled=gi===sl.length-1};
+let gt;trk.addEventListener('scroll',()=>{clearTimeout(gt);gt=setTimeout(()=>{gi=Math.round(Math.abs(trk.scrollLeft)/trk.clientWidth);cnt()},60)},{passive:true});
+document.querySelectorAll('[data-g]').forEach(b=>b.addEventListener('click',()=>{box.showModal();document.documentElement.style.overflow='hidden';go(+b.dataset.g,'instant')}));
+box.addEventListener('close',()=>{document.documentElement.style.overflow=''});
 box.querySelector('.bx').addEventListener('click',()=>box.close());
-box.querySelector('.bp').addEventListener('click',()=>show(gi-1));box.querySelector('.bn').addEventListener('click',()=>show(gi+1));
-box.addEventListener('click',e=>{if(e.target===box)box.close()});
-box.addEventListener('keydown',e=>{const r=document.documentElement.dir==='rtl'?-1:1;if(e.key==='ArrowLeft')show(gi-r);if(e.key==='ArrowRight')show(gi+r)});
+box.querySelector('.bp').addEventListener('click',()=>go(gi-1));box.querySelector('.bn').addEventListener('click',()=>go(gi+1));
+box.addEventListener('keydown',e=>{const r=document.documentElement.dir==='rtl'?-1:1;if(e.key==='ArrowLeft'){e.preventDefault();go(gi-r)}if(e.key==='ArrowRight'){e.preventDefault();go(gi+r)}});
+addEventListener('resize',()=>box.open&&go(gi,'instant'));
 // langue de la page (une URL par langue pour le référencement)
 const hl=document.documentElement.lang;let init=hl==='ary'?'ary':hl.startsWith('zgh')?'zgh':'fr';try{LAT=!!localStorage.getItem('cht-lat')}catch(e){}
 setLang(init);

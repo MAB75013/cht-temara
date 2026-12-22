@@ -6,7 +6,7 @@ Site vitrine statique (HTML/CSS/JS, sans dépendance ni build) — français, da
 - `index.html` — page unique
 - `assets/css/style.css` — styles (mobile-first)
 - `assets/js/app.js` — traductions, choix de langue, menu, animations
-- `assets/img/` — photos (grand format + `-800` pour mobile), favicon
+- `assets/img/` — photo de façade, favicon
 
 ## Réglages rapides (dans `assets/js/app.js`)
 - `const WA=""` → numéro WhatsApp du centre au format international sans « + » (ex. `2126XXXXXXXX`). Vide = bouton masqué.
@@ -18,11 +18,12 @@ Site vitrine statique (HTML/CSS/JS, sans dépendance ni build) — français, da
 - Mentions légales : directeur de la publication, hébergeur
 - Relecture des textes en tamazight par un locuteur natif
 
-- Contenus repris de hemodialysetemara.com (photos de 2017) : conventions (CNOPS, CNSS, FAR, PPP), horaires, équipements, salariés visibles sur la photo d'équipe
-- Tamazight : les textes ajoutés s'affichent en français en attendant une traduction
+- Contenus repris de hemodialysetemara.com : conventions (CNOPS, CNSS, FAR, PPP), date d'ouverture, confort, e-mail, fax
+- « Fauteuil » ou « lit » dans le déroulé d'une séance : les photos montrent des lits
+- Tamazight : les textes ajoutés sont masqués (classe `.ntz`) en attendant une traduction
 
 ## Photos
-Versions retouchées fournies par MAB (IA), d'après la galerie de hemodialysetemara.com. La ligne arabe de l'enseigne, déformée par l'IA, a été remplacée par celle des photos d'origine sur `facade`, `facade-rue` et `partage`. Les visages de `equipe` ont été redessinés par l'IA : à valider par les personnes concernées.
+Versions retouchées fournies par MAB (IA), d'après la galerie de hemodialysetemara.com, ramenées à deux formats (3:2 et 4:5) et à une même lumière. La ligne arabe de l'enseigne, déformée par l'IA, a été remplacée par celle de la photo d'origine sur `facade` et `partage`. Pas de photo d'équipe : l'IA avait redessiné les visages.
 
 ## Référencement
 - Une page par langue : `/` (FR), `/ar/` (darija), `/zgh/` (tamazight), avec balises hreflang et canonical
