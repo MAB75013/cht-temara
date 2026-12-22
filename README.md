@@ -23,7 +23,7 @@ Site vitrine statique (HTML/CSS/JS, sans dépendance ni build) — français, da
 - Tamazight : les textes ajoutés sont masqués (classe `.ntz`) en attendant une traduction
 
 ## Photos
-Versions retouchées fournies par MAB (IA), d'après la galerie de hemodialysetemara.com, ramenées à deux formats (3:2 et 4:5) et à une même lumière. La ligne arabe de l'enseigne, déformée par l'IA, a été remplacée par celle de la photo d'origine sur `facade` et `partage`. Pas de photo d'équipe : l'IA avait redessiné les visages.
+Versions retouchées fournies par MAB (IA), d'après la galerie de hemodialysetemara.com, ramenées à deux formats (3:2 et 4:5) et étalonnées sur la palette du site (ciel vers le bleu acier, blancs bleutés, verts sauge, rose adouci). La ligne arabe de l'enseigne, déformée par l'IA, a été remplacée par celle de la photo d'origine sur `facade` et `partage`. Pas de photo d'équipe : l'IA avait redessiné les visages.
 
 ## Référencement
 - Une page par langue : `/` (FR), `/ar/` (darija), `/zgh/` (tamazight), avec balises hreflang et canonical
